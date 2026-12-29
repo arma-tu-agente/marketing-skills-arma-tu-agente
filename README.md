@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="assets/marketing-arma-tu-agente-banner.svg" alt="Arma tu Agente · Marketing · un agente, 5 áreas" width="1160">
-</p>
+<img src="assets/marca/banner.png" width="100%" alt="Marketing: descubre qué arreglar primero">
 
 # Marketing · Arma tu Agente
 
@@ -8,7 +6,16 @@
 
 Tu agente revisa tu web o tu Instagram, te hace como máximo cuatro preguntas, elige **un solo atasco** y te entrega un plan en dos semanas: lo que haces tú, con los minutos que toma, y lo que te deja listo tu agente para tu visto. Está pensado para dueños y jefes de pymes que no son técnicos.
 
-[**▶ Empezar en 5 minutos, sin instalar nada**](arma-tu-agente-marketing/EMPEZAR.md) · [Instalar en Claude Code o Codex](arma-tu-agente-marketing/README.md) · [Avanzado (opcional)](arma-tu-agente-marketing/avanzado/README.md)
+<p align="center">
+  <a href="arma-tu-agente-marketing/EMPEZAR.md"><img src="assets/marca/boton-partir.png" width="270" alt="Empezar en 5 minutos, sin instalar nada"></a>
+  <a href="https://villelab.com/arma-tu-agente/diagnostico"><img src="assets/marca/boton-diagnostico.png" width="270" alt="Hacer el diagnóstico"></a>
+</p>
+
+Se empieza sin instalar nada. ¿Ya usas agentes? [Instalar en Claude Code o Codex](arma-tu-agente-marketing/README.md) · [Avanzado (opcional)](arma-tu-agente-marketing/avanzado/README.md)
+
+## Así se usa
+
+<img src="assets/marca/como-se-usa.png" width="100%" alt="1, cuéntale de tu negocio. 2, elige un atasco. 3, sales con un plan de 14 días.">
 
 ## Qué hace tu agente en Marketing
 
@@ -38,8 +45,6 @@ Los otros cuatro skills vienen en camino. ¿No sabes por cuál partir? Haz el [d
 
 Los ejemplos de este repositorio son ficticios. Puedes empezar sin conectar ninguna cuenta.
 
-[Arma tu Agente](https://armatuagente.cl/)
-
 ## Cuéntanos cómo te fue
 
 Creado por **Álvaro Villena**. ¿Probaste el skill con tu agente? Nos encantaría saber qué te sirvió, qué no calzó o qué le agregarías.
@@ -48,3 +53,17 @@ Creado por **Álvaro Villena**. ¿Probaste el skill con tu agente? Nos encantar�
 - **¿Ya hiciste una mejora?** [Compártela con un Pull Request](https://github.com/serviciosvillelabs-arma-tu-agente/marketing-skills-arma-tu-agente/pulls) y cuéntanos qué cambiaste y por qué.
 
 Estos espacios son públicos. No incluyas claves, datos de clientes ni conversaciones privadas.
+
+## Sigue armando tu agente
+
+<p align="center">
+  <a href="https://github.com/arma-tu-agente/skills"><img src="assets/marca/ver-skills.png" width="49%" alt="Skills: menos pega repetida"></a>
+  <a href="https://github.com/arma-tu-agente/mi-agente"><img src="assets/marca/ver-mi-agente.png" width="49%" alt="Mi-Agente: sabe cómo trabajas"></a>
+  <a href="https://github.com/arma-tu-agente/agent-ui"><img src="assets/marca/ver-agent-ui.png" width="49%" alt="Agent UI: conversa con él"></a>
+  <a href="https://github.com/arma-tu-agente/mi-oficina"><img src="assets/marca/ver-mi-oficina.png" width="49%" alt="Mi Oficina: todo tu equipo"></a>
+</p>
+
+<p align="center">
+  <a href="https://villelab.com/arma-tu-agente/productos/"><img src="assets/marca/boton-productos.png" width="270" alt="Ver todo lo que hay"></a>
+  <a href="https://armatuagente.cl"><img src="assets/marca/boton-curso.png" width="270" alt="Ir a armatuagente.cl"></a>
+</p>

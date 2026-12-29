@@ -15,7 +15,7 @@ Se empieza sin instalar nada. ¿Ya usas agentes? [Instalar en Claude Code o Code
 
 ## Así se usa
 
-<img src="assets/marca/como-se-usa.png" width="100%" alt="1, cuéntale de tu negocio. 2, elige un atasco. 3, sales con un plan de 14 días.">
+<img src="assets/marca/como-se-usa.png" width="100%" alt="1, cuéntale de tu negocio. 2, tu agente elige un solo atasco. 3, sales con un plan de 14 días.">
 
 ## Qué hace tu agente en Marketing
 
